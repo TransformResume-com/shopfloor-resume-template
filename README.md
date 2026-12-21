@@ -1,2 +1,26 @@
-# shopfloor-resume-template
-A one-page A4 resume with a small square photo for operations and plant managers in manufacturing.
+# Shopfloor Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/shopfloor-resume-template?ref=github)
+
+![Shopfloor Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a298b0-84bf-758c-9183-d33510028b9e/1797864822533.webp)
+
+[Download the sample PDF](shopfloor-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume with a small square photo for operations and plant managers in manufacturing. A Plant scale strip under the name shows headcount, output and OEE at a glance, and roles sit in a ruled ledger of years, scope and results. Condensed denim headings over a clean sans, and the header closes up neatly when the photo is hidden.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Shopfloor Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
