@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for operations and plant managers in manufacturing. A Plant scale strip under the name shows headcount, output and OEE at a glance, and roles sit in a ruled ledger of years, scope and results. Condensed denim headings over a clean sans, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for operations and plant managers in manufacturing.
+
+## Keywords
+
+Shopfloor resume template, Shopfloor resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
